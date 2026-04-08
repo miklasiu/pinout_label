@@ -10,7 +10,11 @@ Once I had KiCad symbols I thought it would be nice to group pins by function...
 
 Once I had pin functions I thought it would be nice to color pins by function...(still TODO)
 
-Now I think it would be nice to finish it sometime... The core works though - you can generate and print labels.
+Now I think it would be nice to finish it sometime... The core works though - you can generate and print labels. Generally SIP, ZIP, DIP packages work well,
+PLCC - mirrored is wrong and not sure if PGA is even useful (but it works).
+SIP is great for pin headers too.
+
+Do I need to describe data files syntax, or is it clear enough?
 
 >I plan to be able to load chip data from external files. For now edit chip.toml and packages.toml to add your chips.
 
@@ -39,6 +43,6 @@ will create mc6809e.svg file
 
 ![MC6809e](doc/mc6809e.svg)
 
-witch can be later printed in 100% zoom:
+witch can be later printed in 100% zoom and glued to your chips:
 
 ![prototype](doc/proto.jpg)
