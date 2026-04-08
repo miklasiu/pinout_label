@@ -2,3 +2,4 @@
 *.kicad_sym
 .venv/*
 __pycache__/*
+.idea/*

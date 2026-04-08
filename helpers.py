@@ -1,4 +1,3 @@
-import ttf_opensans
 from svg import Style
 from base64 import b64encode
 from ttf_opensans import opensans, TTFFont

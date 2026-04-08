@@ -649,9 +649,8 @@ def cli():
     arg_parser.add_argument('-s', action='store_true',
                             help='Try to open generated file with the default program. '
                                  'Uses "start" on Windows; "xdg-open" on Linux; "open" on MacOS')
-    arg_parser.add_argument('-v', action='count', default=0)
+    arg_parser.add_argument('-v', action='count', default=0, help='Be verbose, -vv to be more verbose.')
     arg_parser.add_argument('-l', type=float, default=line_width, help='Drawing line width.')
-    arg_parser.add_argument('-i', action='store_true', help='Add chip ids.')
     arg_parser.add_argument('-k', '--kicad-sym', action='store_true', help='Generate Kicad Symbol Library instead.')
     arg_parser.add_argument('-n', '--name', action='store_true', help='Generate label with chip name.')
     arg_parser.add_argument('-m', '--mirrored', action='store_true', help='Generate mirrored label to be placed on the bottom side.')
