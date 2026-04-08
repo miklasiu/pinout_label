@@ -1,0 +1,13 @@
+[project]
+name = "pinout-label"
+version = "0.1.0"
+description = "Chip pinout label generator."
+requires-python = ">=3.11"
+dependencies = [
+    "svg.py",
+    "Pillow",
+    "ttf-opensans"
+]
+
+[project.scripts]
+pinout-label = "pinout_label:cli"

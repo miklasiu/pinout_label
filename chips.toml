@@ -1,0 +1,492 @@
+#CPU
+[Z80]
+package = "06DIP"
+pins = [
+    "A11", "A12", "A13",     "A14",   "A15",    "CLK",    "D4",   "D3",    "D5",   "D6",
+    "+5V", "D2",  "D7",      "D0",    "D1",     "/INT",   "/NMI", "/HLT",  "MREQ", "IORQ",
+    "/RD", "/WR", "/BUSACK", "/WAIT", "/BUSRQ", "/RESET", "/M1",  "/RFSH", "GND",  "A0",
+    "A1",  "A2",  "A3",      "A4",    "A5",     "A6",     "A7",   "A8",    "A9",   "A10"
+]
+
+[6502]
+package = "06DIP"
+pins = [
+    "Vss", "RDY", "Ph1 out", "/IRQ", "NC", "/NMI", "SYNC", "Vcc", "A0", "A1",
+    "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11",
+    "GND", "A12", "A13", "A14", "A15", "D7", "D6", "D5", "D4", "D3",
+    "D2", "D1", "D0", "R/W", "NC", "NC", "Ph0 in", "SO", "Ph2 out", "/RES"
+]
+
+[6510]
+package = "06DIP"
+pins = [
+    "Ph0 in", "RDY", "/IRQ", "/NMI", "AEC", "Vcc", "A0", "A1", "A2", "A3",
+    "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12", "A13",
+    "GND", "A14", "A15", "P5", "P4", "P3", "P2", "P1", "P0", "D7",
+    "D6", "D5", "D4", "D3", "D2", "D1", "D0", "R/W", "Ph2 out", "/RES"
+]
+
+[SALLY]
+package = "06DIP"
+pins = [
+    "Vss", "RDY", "Ph1 out", "/IRQ", "NC", "/NMI", "NC", "Vcc", "A0", "A1",
+    "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11",
+    "GND", "A12", "A13", "A14", "A15", "D7", "D6", "D5", "D4", "D3",
+    "D2", "D1", "D0", "NC", "/HALT", "R/W", "Ph0 in", "SO", "Ph2 out", "/RES"
+]
+
+[C014806]
+see = "SALLY"
+
+[i486DX]
+package = "PGA168"
+
+[i486DX.pins]
+A1="D20"
+A2="D22"
+A3="TCK"
+A4="D23"
+A5="DP3"
+A6="D24"
+A7="Vss"
+A8="D29"
+A9="Vss"
+A10="NC"
+A11="Vss"
+A12="NC"
+A13="NC"
+A14="TDI"
+A15="IGNNE#"
+A16="INTR"
+A17="AHOLD"
+B1="D19"
+B2="D21"
+B3="Vss"
+B4="Vss"
+B5="Vss"
+B6="D25"
+B7="Vcc"
+B8="D31"
+B9="Vcc"
+B10="NC"
+B11="Vcc"
+B12="NC"
+B13="NC"
+B14="TMS"
+B15="NMI"
+B16="TDO"
+B17="EADS#"
+C1="D11"
+C2="D18"
+C3="CLK"
+C4="Vcc"
+C5="Vcc"
+C6="D27"
+C7="D26"
+C8="D28"
+C9="D30"
+C10="NC"
+C11="UP#"
+C12="NC"
+C13="NC"
+C14="FERR#"
+C15="FLUSH#"
+C16="RESET"
+C17="BS16#"
+D1="D9"
+D2="D13"
+D3="D17"
+D4="--"
+D15="A20M#"
+D16="BS8#"
+D17="BOFF#"
+E1="Vss"
+E2="Vcc"
+E3="D10"
+E15="HOLD"
+E16="Vcc"
+E17="Vss"
+F1="DP1"
+F2="D8"
+F3="D15"
+F15="KEN#"
+F16="RDY#"
+F17="BE3#"
+G1="Vss"
+G2="Vcc"
+G3="D12"
+G15="NC"
+G16="Vcc"
+G17="Vss"
+H1="Vss"
+H2="D3"
+H3="DP2"
+H15="BRDY#"
+H16="Vcc"
+H17="Vss"
+J1="Vcc"
+J2="D5"
+J3="D16"
+J15="BE2#"
+J16="BE1#"
+J17="PCD"
+K1="Vss"
+K2="Vcc"
+K3="D14"
+K15="BE0#"
+K16="Vcc"
+K17="Vss"
+L1="Vss"
+L2="D6"
+L3="D7"
+L15="PWT"
+L16="Vcc"
+L17="Vss"
+M1="Vss"
+M2="Vcc"
+M3="D4"
+M15="D/C#"
+M16="Vcc"
+M17="Vss"
+N1="D2"
+N2="D1"
+N3="DP0"
+N15="LOCK#"
+N16="M/IO#"
+N17="W/R#"
+P1="D0"
+P2="A29"
+P3="A30"
+P15="HLDA"
+P16="Vcc"
+P17="Vss"
+Q1="A31"
+Q2="Vss"
+Q3="A17"
+Q4="A19"
+Q5="A21"
+Q6="A24"
+Q7="A22"
+Q8="A20"
+Q9="A16"
+Q10="A13"
+Q11="A9"
+Q12="A5"
+Q13="A7"
+Q14="A2"
+Q15="BREQ"
+Q16="PLOCK#"
+Q17="PCHK#"
+R1="A28"
+R2="A25"
+R3="Vcc"
+R4="Vss"
+R5="A18"
+R6="Vcc"
+R7="A15"
+R8="Vcc"
+R9="Vcc"
+R10="Vcc"
+R11="Vcc"
+R12="A11"
+R13="A8"
+R14="Vcc"
+R15="A3"
+R16="BLAST#"
+R17="NC"
+S1="A27"
+S2="A26"
+S3="A23"
+S4="NC"
+S5="A14"
+S6="Vss"
+S7="A12"
+S8="Vss"
+S9="Vss"
+S10="Vss"
+S11="Vss"
+S12="Vss"
+S13="A10"
+S14="Vss"
+S15="A6"
+S16="A4"
+S17="ADS#"
+
+[MC6809E]
+package = "06DIP"
+pins = [
+    "Vss", "/NMI", "/IRQ", "/FIRQ", "BS", "BA", "Vcc", "A0", "A1", "A2",
+    "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12",
+    "A13", "A14", "A15", "D7", "D6", "D5", "D4", "D3", "D2", "D1",
+    "D0", "R/W", "BUSY", "E", "Q", "AVMA", "/RESET", "LIC", "TSC", "/HALT"
+]
+
+[MC6809E.pin_groups]
+control_in.pins = ["/NMI", "/IRQ", "/FIRQ", "/RESET", "/HALT", "TSC"]
+control_in.kicad_el_type = "input"
+clock.pins = ["E", "Q"]
+clock.kicad_el_type = "input"
+clock.kicad_gr_type = "clock"
+address.pins = ["A0", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12", "A13", "A14", "A15"]
+address.kicad_el_type = "tri_state"
+dir.pins = ["R/W"]
+dir.kicad_el_type = "tri_state"
+control_out.pins = ["BUSY", "BA", "BS", "LIC", "AVMA"]
+control_out.kicad_el_type = "output"
+power.pins = ["Vss", "Vcc"]
+power.kicad_el_type = "power_in"
+data.pins = ["D7", "D6", "D5", "D4", "D3", "D2", "D1", "D0"]
+data.kicad_el_type = "bidirectional"
+
+[6809E]
+see = "MC6809E"
+
+# IO
+[MC6821]
+package = "06DIP"
+pins = [
+    "Vss", "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PB0", "PB1", "PB2", "PB3", "PB4", "PB5", "PB6", "PB7", "CB1", "CB2", "Vcc",
+    "R/W", "CS0", "/CS2", "CS1", "E", "D7", "D6", "D5", "D4", "D3", "D2", "D1", "D0", "/RESET", "RS1", "RS0", "/IRQB", "/IRQA", "CA2", "CA1"
+]
+
+[MC6821.pin_groups]
+power.pins = ["Vss", "Vcc"]
+power.kicad_el_type = "power_in"
+port_a.pins = ["PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7"]
+port_a.kicad_el_type = "bidirectional"
+ctl1.pins = ["CA1", "CB1"]
+ctl1.kicad_el_type = "input"
+ctl2.pins = ["CA2", "CB2"]
+ctl2.kicad_el_type = "bidirectional"
+port_b.pins = ["PB0", "PB1", "PB2", "PB3", "PB4", "PB5", "PB6", "PB7"]
+port_b.kicad_el_type = "bidirectional"
+data.pins = ["D7", "D6", "D5", "D4", "D3", "D2", "D1", "D0"]
+data.kicad_el_type = "bidirectional"
+ctl_in.pins = ["R/W", "CS0", "/CS2", "CS1", "/RESET", "RS1", "RS0"]
+ctl_in.kicad_el_type = "input"
+clock.pins = ["E"]
+clock.kicad_el_type = "input"
+clock.kicad_gr_type = "clock"
+ctl_out.pins = ["/IRQB", "/IRQA"]
+ctl_out.kicad_el_type = "output"
+
+[6520]
+package = "06DIP"
+
+[6521]
+package = "06DIP"
+
+[6522]
+see = "6521"
+
+[8255]
+package = "06DIP"
+
+# DRAM
+[4416]
+package = "03DIP"
+pins = [
+    "/OE", "D0", "D1", "/WE", "/RAS", "A6", "A5", "A4", "Vcc",
+    "A7", "A3", "A2", "A1", "A0", "D2", "/CAS", "D3", "Vss"
+]
+pin_groups.see = "memory"
+
+[4464]
+see = "4416"
+
+[4116]
+package = "03DIP"
+pins = [
+    "-5V", "Din", "/WE", "/RAS", "A0", "A2", "A1", "+12V",
+    "+5V", "A5", "A4", "A3", "A6", "Dout", "/CAS", "Vss"
+]
+pin_groups.see = "memory"
+
+[4164]
+package = "03DIP"
+pins = [
+    "N/C", "Din", "/WE", "/RAS", "A0", "A2", "A1", "Vcc",
+    "A7", "A5", "A4", "A3", "A6", "Dout", "/CAS", "Vss"
+]
+pin_groups.see = "memory"
+
+[41256]
+see = "4164"
+
+[2764]
+package = "06DIP"
+pins = [
+    "Vpp", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "NC", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[27128]
+package = "06DIP"
+pins = [
+    "Vpp", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[27256]
+package = "06DIP"
+pins = [
+    "Vpp", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "A14", "Vcc"
+]
+pin_groups.see = "memory"
+
+[27512]
+package = "06DIP"
+pins = [
+    "A15", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "Vpp/OE", "A11", "A9", "A8", "A13", "A14", "Vcc"
+]
+pin_groups.see = "memory"
+
+[64kx8-EPROM]
+see = "2764"
+[128kx8-EPROM]
+see = "27128"
+[256kx8-EPROM]
+see = "27256"
+[512kx8-EPROM]
+see = "27512"
+
+[SST39SF010]
+package = "06DIP"
+pins = [
+    "NC", "A16", "A15", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "A14", "NC", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[SST39SF020]
+package = "06DIP"
+pins = [
+    "NC", "A16", "A15", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "A14", "A17", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[SST39SF040]
+package = "06DIP"
+pins = [
+    "A18", "A16", "A15", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "A14", "A17", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[memory.pin_groups]
+address.pins = 'A\d+'
+address.kicad_el_type = "input"
+data.pins = "D.+"
+data.kicad_el_type = "bidirectional"
+power.pins = "V..|[+-]\\d+V"
+power.kicad_el_type = "power_in"
+control.pins = ["/CE", "/OE", "/WE", "/CAS", "/RAS"]
+control.kicad_el_type = "input"
+
+[4Mx8-Flash]
+see = "SST39SF040"
+
+[TC2068]
+package = "PLCC68"
+pins = [
+    "A0", "A3", "KB1", "KB2", "KB0", "KB3", "", "MUX", "CSYNC", "TPIN",
+    "D0", "TPOUT", "D3", "PHI", "MA5", "MA6", "D4", "GND", "D5", "BRIGHT",
+    "MA4", "CAS", "A7RB", "RD", "A15", "50/60Hz", "A13", "RFSR", "", "A14",
+    "MREQ", "IORQGE", "INT", "BE", "ROMCS", "XTA1", "XTA0", "ROSCS", "EXROM", "G",
+    "B", "WR", "", "R", "RAS", "CAS1", "TS", "CAS2", "MA2", "WR",
+    "Vcc", "D7", "MA1", "MA7", "MA3", "D6", "MA0", "D2", "D1", "A5",
+    "RDN", "A7", "BCI", "A6", "", "A2", "A4", "A1"
+]
+
+[61256]
+package = "03DIP"
+pins = [
+    "A14", "A12", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "D0", "D1", "D2", "Vss",
+    "D3", "D4", "D5", "D6", "D7", "/CE", "A10", "/OE", "A11", "A9", "A8", "A13", "/WE", "Vcc"
+]
+pin_groups.see = "memory"
+
+[7414]
+package = "03DIP"
+pins = [
+    "1A", "1Y", "2A", "2Y", "3A", "3Y", "Vss",
+    "4Y", "4A", "5Y", "5A", "6Y", "6A", "Vdd"
+]
+
+[74138]
+package = "03DIP"
+pins = [
+    "A0", "A1", "A2", "/G2A", "/G2B", "G1", "/Y7", "Vss",
+    "/Y6", "/Y5", "/Y4", "/Y3", "/Y2", "/Y1", "/Y0", "Vdd"
+]
+
+[74193]
+package = "03DIP"
+pins = [
+    "P1", "Q1", "Q0", "CPD", "CPU", "Q2", "Q3", "Vss",
+    "P3", "P2", "PL", "TCU", "TCD", "MR", "P0", "Vcc"
+]
+
+[74574]
+package = "03DIP"
+pins = ["/OE", "1D", "2D", "3D", "4D", "5D", "6D", "7D", "8D", "Vss",
+        "CLK", "8Q", "7Q", "6Q", "5Q", "4Q", "3Q", "2Q", "1Q", "Vcc"]
+
+
+[TIHLA-MMU]
+package = "03DIP"
+pins = [
+    "CLK", "/RS", "/ES", "A15", "A14", "A13", "A12", "A11", "A10", "A9", "A8", "Vss",
+    "R/W", "/ARW", "/CSI", "/CSE", "/CSP", "/CSR", "/CSL", "/CSH", "E", "Q", "OSC2", "Vcc"
+]
+[TIHLA-MMU.pin_groups]
+clock.pins = "CLK"
+clock.kicad_el_type = "input"
+clock.kicad_gr_type = "clock"
+address.pins = "A\\d+"
+address.kicad_el_type = "input"
+power.pins = "V.."
+power.kicad_el_type = "power_in"
+control_in.pins = ["/RS", "/ES", "R/W"]
+control_in.kicad_el_type = "input"
+control_out.pins = ["/CSI", "/CSR", "/CSE", "/CSP", "OSC2", "/CSL", "/CSH", "/ARW"]
+control_out.kicad_el_type = "output"
+clock_out.pins = ["Q", "E"]
+clock_out.kicad_el_type = "output"
+
+[8565]
+package = "06DIP"
+pins = [
+    "D6", "D5", "D4", "D3", "D2", "D1", "D0", "/IRQ", "LP", "/CS", "R/W", "BA", "Vdd", "Color", "SYN/LUM", "AEC", "Phi0", "/RAS", "/CAS", "Vss",
+    "ClrCLK", "PixCLK", "A11", "A0/A8", "A1/A9", "A2/A10", "A3/A11", "A4/A12", "A5/A13", "A6", "A7", "A8", "A9", "A10", "D11", "D10", "D9", "D8", "D7", "Vcc"
+]
+
+[TIHLA-BUS]
+package = "SIP6mm"
+pins = [
+    "GND", "+5V",
+    "D0", "D1", "D2", "D3", "D4", "D5", "D6", "D7",
+    "A0", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12", "A13", "A14", "A15",
+    "EA14", "EA15", "EA16", "EA17", "EA18", "EA19", "EA20","EA21",
+    "FIRQ", "IRQ", "NMI", "LIC", "AVMA", "BUSY", "BA", "BS",
+    "RW", "GWR", "HALT", "RESET", "TSC", "CSI", "CSE",
+    "", "", "",
+    "E", "Q", "17.734", "8.867",
+    "GND", "+5V"
+]
+
+[DP8473]
+package = "06DIP"
+pins = [
+    "WDATA", "DIR", "DR1", "DR0", "MTR1", "MTR0", "HD SEL", "TRK0", "INDEX", "WRT PRT",
+    "Vcca", "Vcc", "RESET", "/WR", "/RD", "/CS",
+    "A0", "A1", "A2", "D0", "D1", "D2", "D3", "D4",
+    "GNDb", "D5", "D6", "D7", "DRQ", "/DAK", "TC", "INT",
+    "DSKCHG/R", "GNDc", "OSC2/CLK", "OSC1", "GNDa", "FILTER", "FGND500", "FGND250",
+    "RDATA", "PUMP/PRE", "DRVTYP", "SETCUR", "WGATE", "STEP", "RPM/LC", "GNDd"
+]

@@ -1,0 +1,32 @@
+[06DIP]
+width = 13.97  # 0.6" - 0.05" = 0.55"
+pin_pitch = 2.54  # 0.1"
+package_type = "dip"
+
+[03DIP]
+width = 6.35  # 0.3" - 0.05" = 0.25"
+pin_pitch = 2.54  # 0.1"
+package_type = "dip"
+
+[PLCC68]
+width = 22.61
+height = 22.61
+pin_pitch = 1.27  # 0.05"
+package_type = "plcc"
+pin_count = 68
+
+[PGA168]
+pin_pitch = 2.54
+package_type = "pga"
+pga_x = 17
+pga_y = 17
+
+[SIP8mm]
+width = 8
+pin_pitch = 2.54
+package_type = "sip"
+
+[SIP6mm]
+width = 6
+pin_pitch = 2.54
+package_type = "sip"
