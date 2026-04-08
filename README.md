@@ -43,6 +43,6 @@ will create mc6809e.svg file
 
 ![MC6809e](doc/mc6809e.svg)
 
-witch can be later printed in 100% zoom and glued to your chips:
+witch can be later printed in 100% zoom and [glued](https://www.google.com/search?q=Klej+w+sztyfcie+Glue+Stick) to your chips:
 
 ![prototype](doc/proto.jpg)
